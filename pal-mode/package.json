@@ -1,0 +1,67 @@
+{
+  "name": "@local/pal-mode",
+  "version": "2.1.0",
+  "type": "module",
+  "description": "PAL Mode (program-aided reasoning): a per-session toggle that adds sandboxed Python execution, Host-decoded cross-checking, typed failure recovery, and distinct-model auditing (auto/explicit/off) to DeepSeek Harness.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "pal",
+    "program-aided-reasoning",
+    "code-execution",
+    "sandbox",
+    "verification"
+  ],
+  "license": "MIT",
+  "author": "Nischal Poudel",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nischal079/dsh-plugins.git",
+    "directory": "pal-mode"
+  },
+  "homepage": "https://github.com/Nischal079/dsh-plugins",
+  "bugs": {
+    "url": "https://github.com/Nischal079/dsh-plugins/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "scripts",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "test": "node scripts/test.mjs",
+    "pack": "npm pack --dry-run"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

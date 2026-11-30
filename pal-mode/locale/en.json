@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "PAL mode",
+    "description": "Program-aided reasoning: a per-session toggle for sandboxed Python execution, Host-decoded cross-checking, and inspectable reports."
+  }
+}

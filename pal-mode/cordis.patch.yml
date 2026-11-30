@@ -1,0 +1,39 @@
+# PAL Mode bundle.
+#
+# One host row installs the plugin. PAL is off unless a session turns it on
+# from the composer toggle, so this row changes nothing about an OFF session:
+# no prompt section is contributed and neither PAL tool is admitted.
+#
+# Per-session mode, execution plans, and run reports live under
+# `$DSH_HOME/pal/`; they are plugin-owned state, not session-log events.
+- insert:
+    - id: pal-mode
+      name: '@local/pal-mode'
+      config:
+        enabled: true
+        maxAttempts: 3
+        maxPlanRevisions: 5
+        executionTimeoutMs: 120000
+        memoryLimitMb: 2048
+        maxOutputBytes: 262144
+        requireVerification: true
+        requireAnswerCheck: true
+        answerRtol: 0.000001
+        answerAtol: 0.000000001
+        maxChecks: 32
+        maxProgramChars: 200000
+        retentionRuns: 20
+        verifiedRunRetention: 50
+        pinVerifiedRuns: true
+        outputDetail: compact
+        redactSecrets: true
+        pythonPath: ''
+        crossVerifierMode: auto
+        crossVerifierRequireConfidence: true
+        crossVerifierProvider: ''
+        crossVerifierModel: ''
+        crossVerifierTimeoutMs: 60000
+        crossVerifierMaxTokens: 2000
+        crossVerifierMaxProgramChars: 120000
+        extraGuidance: ''
+        verbose: false
