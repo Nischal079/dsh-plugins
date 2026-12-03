@@ -1,4 +1,4 @@
-# PAL Mode:Program-Aided Reasoning for DeepSeek Harness
+# PAL Mode : Program-Aided Reasoning for DeepSeek Harness
 
 PAL Mode is a per-session toggle that lets the model use Python for computations without turning every answer into “the code ran, therefore it is correct.”
 
