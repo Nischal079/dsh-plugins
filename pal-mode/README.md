@@ -11,8 +11,8 @@ A clean exit code is not a success tier. The positive tiers are:
 
 | Tier | Meaning |
 | --- | --- |
-| `protocol_verified` — **Cross-checked** | A separate verifier ran, every Host-decoded check passed, every declared property was covered, at least one check was anchored to the primary answer, and the two answers agree within tolerance. |
-| `cross_verified` — **Cross-verified** | The above, plus an audit by a **distinct model** that did not disagree and reported at least medium confidence. |
+| `protocol_verified`  **Cross-checked** | A separate verifier ran, every Host-decoded check passed, every declared property was covered, at least one check was anchored to the primary answer, and the two answers agree within tolerance. |
+| `cross_verified`  **Cross-verified** | The above, plus an audit by a **distinct model** that did not disagree and reported at least medium confidence. |
 
 Neither tier proves correctness or that the premises are right. Host-decoded checks trust the verifier’s observations; two programs can share the same wrong model of the problem. The UI and model-facing text say “cross-checked,” never “verified,” and the badge tooltip/panel states this boundary.
 
