@@ -1,11 +1,11 @@
 # PAL Mode : Program-Aided Reasoning for DeepSeek Harness
 
-PAL Mode is a per-session toggle that lets the model use Python for computations without turning every answer into “the code ran, therefore it is correct.”
+PAL Mode is a per session toggle that lets the model use Python for computations without turning every answer into “the code ran, therefore it is correct.”
 
 **OFF is the default and changes nothing.** With PAL on, the model gets a compact policy section and two tools:
 
-- `pal_plan` — record the observable, units, algorithm, limit case, data provenance, expected output, and Host-decodable verification properties before execution. A plan revision keeps the same attempt budget.
-- `pal_run` — run the plan’s Python program in the confined subprocess sandbox, then run a **separate verifier process**, and return a Host-decoded verdict.
+ `pal_plan`  record the observable, units, algorithm, limit case, data provenance, expected output, and Host-decodable verification properties before execution. A plan revision keeps the same attempt budget.
+ `pal_run`  run the plan’s Python program in the confined subprocess sandbox, then run a **separate verifier process**, and return a Host-decoded verdict.
 
 A clean exit code is not a success tier. The positive tiers are:
 
